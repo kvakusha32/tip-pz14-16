@@ -1,0 +1,11 @@
+*.exe
+*.test
+coverage.out
+coverage.html
+.env
+*.docx
+*.pdf
+*.png
+Инструкция.md
+.vscode/
+.idea/
